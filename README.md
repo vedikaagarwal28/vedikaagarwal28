@@ -1,20 +1,12 @@
-<div align="center">
+<img src="./terminal.svg" width="100%" alt="Vedika Agarwal, Full-Stack Engineer Intern: RAG, LLM evaluation and voice agents" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Vedika%20Agarwal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" alt="Vedika Agarwal" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer+Intern+%40+LockedIN;RAG+%26+LLM+Evaluation;Voice+and+Chat+Agents;FastAPI+%2B+PostgreSQL" alt="Typing intro" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedikaagarwall)
-[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agarwalvedika28@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedikaagarwal28)
-
-</div>
+[LinkedIn](https://linkedin.com/in/vedikaagarwall) · [Email](mailto:agarwalvedika28@gmail.com) · [GitHub](https://github.com/vedikaagarwal28)
 
 Third-year Computer Science student at VIT Vellore, also pursuing a B.Sc. in Data Science and Applications at IIT Madras (online). I build AI-powered software, with a focus on retrieval pipelines, evaluation, and voice and chat agents that hold up in production.
 
 ---
 
-## About
+## `> whoami`
 
 - B.Tech in Computer Science and Engineering, VIT Vellore (2024 – 2028), CGPA 9.15 / 10
 - B.Sc. in Data Science and Applications, IIT Madras, online (2024 – 2028)
@@ -23,7 +15,7 @@ Third-year Computer Science student at VIT Vellore, also pursuing a B.Sc. in Dat
 
 ---
 
-## Experience
+## `> cat experience.log`
 
 **Full-Stack Engineer Intern, LockedIN (bagel, an AI sales agent platform)**
 October 2026 – Present
@@ -40,7 +32,7 @@ June 2026 – August 2026
 
 ---
 
-## Projects
+## `> ls projects/`
 
 | Project | Description | Stack |
 |---|---|---|
@@ -52,13 +44,7 @@ June 2026 – August 2026
 
 ---
 
-## Skills
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,fastapi,nodejs,express,react,tailwind,prisma,postgres,supabase,vercel,git,githubactions,linux&perline=9" alt="Tech stack" />
-
-</div>
+## `> cat skills.txt`
 
 | Area | Tools |
 |---|---|
@@ -71,7 +57,7 @@ June 2026 – August 2026
 
 ---
 
-## Achievements
+## `> cat achievements.log`
 
 - Sense Hack 2025: Runner-Up among 350+ teams (36-hour national hackathon, VIT)
 - Code2Create 2025: Top 10 of 2,000+ participants (48-hour national hackathon, VIT)
@@ -80,18 +66,19 @@ June 2026 – August 2026
 
 ---
 
-## GitHub Activity
+## `> ./activity.sh`
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedikaagarwal28/vedikaagarwal28/output/galaga-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/vedikaagarwal28/vedikaagarwal28/output/galaga-contribution-graph.svg" width="100%" alt="Galaga contribution graph" />
+</picture>
 
 </div>
 
 ---
 
-## Contact
+## `> ./contact.sh`
 
 Open to internship and collaboration opportunities. The best way to reach me is on [LinkedIn](https://linkedin.com/in/vedikaagarwall) or by [email](mailto:agarwalvedika28@gmail.com).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=100&section=footer" width="100%" alt="" />
